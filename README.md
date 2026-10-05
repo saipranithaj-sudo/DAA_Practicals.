@@ -82,3 +82,13 @@ Prim’s Algorithm is a greedy algorithm used to find the Minimum Spanning Tree 
 CONCLUSION
 
 The implementation of Prim’s Algorithm in Python successfully finds the Minimum Spanning Tree and calculates its minimum total cost. The algorithm is useful for solving network and connection problems where the objective is to connect all vertices with minimum possible cost.
+
+Practical 10
+
+SUMMARY
+
+Kruskal’s Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a weighted, undirected graph. It sorts all edges in increasing order of weight and selects the smallest edge that does not form a cycle. The process continues until V-1 edges are selected. The algorithm uses the Union-Find technique for efficient cycle detection.
+
+CONCLUSION
+
+Kruskal’s Algorithm provides an efficient way to find the minimum-cost spanning tree of a graph. It is simple to implement and works well for graphs with fewer edges. The algorithm has a time complexity of O(E log E) due to sorting the edges.

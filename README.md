@@ -92,3 +92,23 @@ Kruskal’s Algorithm is a greedy algorithm used to find the Minimum Spanning Tr
 CONCLUSION
 
 Kruskal’s Algorithm provides an efficient way to find the minimum-cost spanning tree of a graph. It is simple to implement and works well for graphs with fewer edges. The algorithm has a time complexity of O(E log E) due to sorting the edges.
+
+Practical 11
+
+SUMMARY
+
+The Floyd-Warshall algorithm is used to find the shortest paths between all pairs of vertices in a weighted graph. It uses a dynamic programming approach to update the shortest distances by considering each vertex as an intermediate vertex. It works with positive and negative edge weights but does not support negative-weight cycles.
+
+CONCLUSION
+
+The Floyd-Warshall algorithm efficiently calculates the shortest distances between every pair of vertices in a graph. It is simple to implement using a distance matrix and is useful in network routing and pathfinding problems. Its time complexity is \(O(V^3)\), and its space complexity is \(O(V^2)\), where \(V\) is the number of vertices.
+
+Practical 12
+
+SUMMARY
+
+The Travelling Salesman Problem (TSP) finds the shortest possible route that visits every city exactly once and returns to the starting city. This program uses permutations to examine all possible routes and identify the route with the minimum total cost.
+
+CONCLUSION
+
+The Travelling Salesman Problem demonstrates how optimization techniques can be used to find the minimum-cost route. The brute-force approach guarantees the optimal solution for small graphs, but its time complexity is \(O(n!)\), making it inefficient for large numbers of cities. It is useful in route planning, logistics, and delivery management.

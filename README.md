@@ -112,3 +112,13 @@ The Travelling Salesman Problem (TSP) finds the shortest possible route that vis
 CONCLUSION
 
 The Travelling Salesman Problem demonstrates how optimization techniques can be used to find the minimum-cost route. The brute-force approach guarantees the optimal solution for small graphs, but its time complexity is \(O(n!)\), making it inefficient for large numbers of cities. It is useful in route planning, logistics, and delivery management.
+
+Practical 5
+
+SUMMARY
+
+The 0/1 Knapsack problem is solved using the Dynamic Programming approach. A DP table is created to calculate the maximum value for each capacity. The algorithm checks whether to include or exclude each item based on its weight and value. Finally, it identifies the selected items and displays the maximum profit.
+
+CONCLUSION
+
+Thus, the 0/1 Knapsack problem was successfully implemented using Dynamic Programming in Python. The program finds the optimal selection of items without exceeding the given knapsack capacity. It helps maximize the total profit efficiently by avoiding unnecessary repeated calculations.
